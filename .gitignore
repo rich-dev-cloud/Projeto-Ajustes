@@ -1,0 +1,54 @@
+# Dependências
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Variáveis de ambiente (nunca commitar secrets)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Build / output
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+
+# Logs e caches
+logs/
+*.log
+.npm/
+.yarn/
+.cache/
+
+# IDE / Editor
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testes e cobertura
+coverage/
+.nyc_output/
+*.lcov
+
+# Misc
+*.pid
+*.seed
+*.pid.lock
+.npm
+.eslintcache
+.node_repl_history
