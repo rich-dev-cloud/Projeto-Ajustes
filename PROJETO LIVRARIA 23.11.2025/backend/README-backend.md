@@ -131,7 +131,18 @@ Retorno:
 - `PATCH /api/pedidos/:id/status` (admin)
   - Body: `{ "status": "pago" }`, por exemplo.
 
-## 7. Usuário admin padrão
+## 7. Testes (TDD)
+
+Os testes do serviço de autenticação seguem o ciclo **Red-Green-Refactor**:
+
+```bash
+npm test
+```
+
+- **Arquivo de teste:** `src/services/auth.service.test.js`
+- **Documentação:** [docs/TDD_AUTH_SERVICE.md](docs/TDD_AUTH_SERVICE.md) — explica o refatoramento, a fase Red (teste falhando), a correção (Green) e as melhorias de segurança e confiabilidade.
+
+## 8. Usuário admin padrão
 
 O arquivo `migrations/002_seed_data.sql` já cria um usuário admin:
 
